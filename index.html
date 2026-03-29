@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Gathering</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: Georgia, serif;
+            color: white;
+            text-align: center;
+        }
+
+        video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+        }
+
+        .text {
+            width: 100%;
+            text-align: center;
+            opacity: 0;
+            position: absolute;
+        }
+
+        .logo {
+            width: 140px;
+            margin-bottom: 15px;
+        }
+
+        .marathi {
+            font-size: 24px;
+            color: #ffd700;
+            margin-top: 8px;
+            font-weight: bold;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+
+        @keyframes showText {
+            0% {opacity: 0; transform: translateY(30px);}
+            10% {opacity: 1; transform: translateY(0);}
+            90% {opacity: 1;}
+            100% {opacity: 0;}
+        }
+
+        .t1 { animation: showText 4s 0s forwards; }
+        .t2 { animation: showText 4s 4s forwards; }
+        .t3 { animation: showText 4s 8s forwards; }
+        .t4 { animation: showText 4s 12s forwards; }
+        .t5 { animation: showText 4s 16s forwards; }
+        .t6 { animation: showText 4s 20s forwards; }
+
+        h1 { font-size: 45px; margin: 10px; }
+        p { font-size: 22px; margin: 6px; }
+    </style>
+</head>
+
+<body>
+
+    <video autoplay muted loop playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <!-- 1 -->
+        <div class="text t1">
+            <img src="logo.png" class="logo">
+            <h1>Rajhans English School</h1>
+            <p class="marathi">राजहंस इंग्लिश स्कूल</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="text t2">
+            <p>Presents</p>
+            <p class="marathi">सादर करीत आहे</p>
+            <h1>Annual Gathering 2026</h1>
+            <p class="marathi">वार्षिक स्नेहसंमेलन</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="text t3">
+            <p>We warmly invite you</p>
+            <p class="marathi">आपणांस  निमंत्रण</p>
+            <p>to our Annual Function</p>
+            <p class="marathi">आमच्या वार्षिक कार्यक्रमासाठी</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="text t4">
+            <p>Date: 2 April 2026</p>
+            <p class="marathi">दिनांक: २ एप्रिल २०२६</p>
+
+            <p>Time: 5:00 PM</p>
+            <p class="marathi">वेळ: सायं. ५:००</p>
+
+            <p>Venue: School Ground</p>
+            <p class="marathi">स्थळ: शाळेचे मैदान</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="text t5">
+            <p>Join us for a memorable evening 🎉</p>
+            <p class="marathi">या अविस्मरणीय सोहळ्यात सहभागी व्हा 🎉</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="text t6">
+            <h1>Thank You</h1>
+            <p class="marathi">धन्यवाद</p>
+            <p>We look forward to your presence</p>
+            <p class="marathi">आपल्या उपस्थितीची आम्ही अपेक्षा करतो</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
